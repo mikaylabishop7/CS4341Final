@@ -1,0 +1,46 @@
+{
+    "courses" : [
+        {
+          "code": "CS1101",
+          "title": "Introduction to Program Design",
+          "credit_units": 0.33333333,
+          "recommended_background": [],
+          "background_note": "",
+          "typical_terms": ["A"]
+        },
+      {
+        "code": "CS2011",
+        "title": "Introduction to Machine Organization and Assembly Language",
+        "credit_units": 0.333333333,
+        "recommended_background": ["CS2301", "CS2303"],
+        "background_note": "Significant knowledge of C/C++ is an alternative",
+        "typical_terms": ["B", "D"]
+
+      },
+      {
+        "code": "CS2022",
+        "title": "Discrete Mathamatics",
+        "credit_units": 0.333333333,
+        "recommended_background": [],
+        "background_note": "",
+        "typical_terms": ["C", "D"]
+      },
+      {
+        "code": "CS2102",
+        "title": "Object-Oriented Design Concepts",
+        "credit_units": 0.333333333,
+        "recommended_background": ["CS1101", "CS1101"],
+        "background_note": "",
+        "typical_terms": ["B", "D"]
+      },
+      {
+        "code": "CS2103",
+        "title": "Accelerated Object-Oriented Design Concepts",
+        "credit_units": 0.333333333,
+        "recommended_background": ["CS1101", "CS1101"],
+        "background_note": "",
+        "typical_terms": ["B", "D"]
+      }
+
+    ]
+}
