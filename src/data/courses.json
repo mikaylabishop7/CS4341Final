@@ -1,0 +1,3799 @@
+{
+  "courses": [
+    {
+      "code": "CS1101",
+      "title": "Introduction to Program Design",
+      "credit_units": 0.33333333,
+      "recommended_background": [],
+      "background_note": "",
+      "typical_terms": [
+        "A",
+        "C"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "A",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "09:00",
+          "end": "09:50",
+          "section": "CS 1101-AL01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1101 - Introduction To Program Design ()"
+        },
+        {
+          "term": "A",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 1101-AL02",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1101 - Introduction To Program Design ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "11:00",
+          "end": "11:50",
+          "section": "CS 1101-AX04",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1101 - Introduction To Program Design ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 1101-AX05",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1101 - Introduction To Program Design ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "13:00",
+          "end": "13:50",
+          "section": "CS 1101-AX06",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1101 - Introduction To Program Design ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "14:00",
+          "end": "14:50",
+          "section": "CS 1101-AX07",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1101 - Introduction To Program Design ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "14:00",
+          "end": "14:50",
+          "section": "CS 1101-AX09",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1101 - Introduction To Program Design ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "12:00",
+          "end": "12:50",
+          "section": "CS 1101-AX10",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1101 - Introduction To Program Design ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "T"
+          ],
+          "start": "15:00",
+          "end": "15:50",
+          "section": "CS 1101-AX12",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1101 - Introduction To Program Design ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "13:00",
+          "end": "13:50",
+          "section": "CS 1101-AX13",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1101 - Introduction To Program Design ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "11:00",
+          "end": "11:50",
+          "section": "CS 1101-AX14",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1101 - Introduction To Program Design ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "T"
+          ],
+          "start": "13:00",
+          "end": "13:50",
+          "section": "CS 1101-AX15",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1101 - Introduction To Program Design ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "16:00",
+          "end": "16:50",
+          "section": "CS 1101-AX17",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1101 - Introduction To Program Design ()"
+        },
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 1101-CL01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": "2027 Spring C Term: CS 1101 - Introduction To Program Design ()"
+        },
+        {
+          "term": "C",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "09:00",
+          "end": "09:50",
+          "section": "CS 1101-CX01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": "2027 Spring C Term: CS 1101 - Introduction To Program Design ()"
+        },
+        {
+          "term": "C",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 1101-CX02",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": "2027 Spring C Term: CS 1101 - Introduction To Program Design ()"
+        },
+        {
+          "term": "C",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "12:00",
+          "end": "12:50",
+          "section": "CS 1101-CX03",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": "2027 Spring C Term: CS 1101 - Introduction To Program Design ()"
+        },
+        {
+          "term": "C",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "14:00",
+          "end": "14:50",
+          "section": "CS 1101-CX04",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": "2027 Spring C Term: CS 1101 - Introduction To Program Design ()"
+        }
+      ],
+      "lab_required": true
+    },
+    {
+      "code": "CS2011",
+      "title": "Introduction to Machine Organization and Assembly Language",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        [
+          "CS2301",
+          "CS2303"
+        ]
+      ],
+      "background_note": "Significant knowledge of C/C++ is an alternative",
+      "typical_terms": [
+        "B",
+        "D"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "13:00",
+          "end": "13:50",
+          "section": "CS 2011-BL01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2011 - Introduction To Machine Organization And Assembly Language ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "09:00",
+          "end": "09:50",
+          "section": "CS 2011-BX01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2011 - Introduction To Machine Organization And Assembly Language ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 2011-BX02",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2011 - Introduction To Machine Organization And Assembly Language ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "11:00",
+          "end": "11:50",
+          "section": "CS 2011-BX03",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2011 - Introduction To Machine Organization And Assembly Language ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "12:00",
+          "end": "12:50",
+          "section": "CS 2011-BX04",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2011 - Introduction To Machine Organization And Assembly Language ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "13:00",
+          "end": "13:50",
+          "section": "CS 2011-BX05",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2011 - Introduction To Machine Organization And Assembly Language ()"
+        },
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "13:00",
+          "end": "13:50",
+          "section": "CS 2011-DL01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 2011 - Introduction To Machine Organization And Assembly Language ()"
+        },
+        {
+          "term": "D",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "08:00",
+          "end": "08:50",
+          "section": "CS 2011-DX01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 2011 - Introduction To Machine Organization And Assembly Language ()"
+        },
+        {
+          "term": "D",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "09:00",
+          "end": "09:50",
+          "section": "CS 2011-DX02",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 2011 - Introduction To Machine Organization And Assembly Language ()"
+        },
+        {
+          "term": "D",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 2011-DX03",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 2011 - Introduction To Machine Organization And Assembly Language ()"
+        },
+        {
+          "term": "D",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "11:00",
+          "end": "11:50",
+          "section": "CS 2011-DX04",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 2011 - Introduction To Machine Organization And Assembly Language ()"
+        },
+        {
+          "term": "D",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "12:00",
+          "end": "12:50",
+          "section": "CS 2011-DX05",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 2011 - Introduction To Machine Organization And Assembly Language ()"
+        }
+      ],
+      "lab_required": true
+    },
+    {
+      "code": "CS2022",
+      "title": "Discrete Math",
+      "credit_units": 0.333333333,
+      "recommended_background": [],
+      "background_note": "",
+      "typical_terms": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable. Discussion meetings are stored separately and require scheduler support.",
+      "offerings": [
+        {
+          "term": "A",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "08:00",
+          "end": "08:50",
+          "section": "CS 2022-AL01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": ""
+        },
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 2022-BL01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": ""
+        },
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "16:00",
+          "end": "16:50",
+          "section": "CS 2022-CL01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        },
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "09:00",
+          "end": "09:50",
+          "section": "CS 2022-DL01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false,
+      "discussion_offerings": [
+        {
+          "term": "A",
+          "type": "Discussion",
+          "days": [
+            "W"
+          ],
+          "start": "09:00",
+          "end": "09:50",
+          "section": "CS 2022-AD01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": ""
+        },
+        {
+          "term": "A",
+          "type": "Discussion",
+          "days": [
+            "W"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 2022-AD02",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": ""
+        },
+        {
+          "term": "A",
+          "type": "Discussion",
+          "days": [
+            "W"
+          ],
+          "start": "12:00",
+          "end": "12:50",
+          "section": "CS 2022-AD03",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": ""
+        },
+        {
+          "term": "A",
+          "type": "Discussion",
+          "days": [
+            "W"
+          ],
+          "start": "13:00",
+          "end": "13:50",
+          "section": "CS 2022-AD04",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": ""
+        },
+        {
+          "term": "A",
+          "type": "Discussion",
+          "days": [
+            "W"
+          ],
+          "start": "15:00",
+          "end": "15:50",
+          "section": "CS 2022-AD05",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": ""
+        },
+        {
+          "term": "B",
+          "type": "Discussion",
+          "days": [
+            "W"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 2022-BD02",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": ""
+        },
+        {
+          "term": "C",
+          "type": "Discussion",
+          "days": [
+            "M"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 2022-CD03",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        },
+        {
+          "term": "C",
+          "type": "Discussion",
+          "days": [
+            "M"
+          ],
+          "start": "12:00",
+          "end": "12:50",
+          "section": "CS 2022-CD05",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        },
+        {
+          "term": "D",
+          "type": "Discussion",
+          "days": [
+            "W"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 2022-DD01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": ""
+        },
+        {
+          "term": "D",
+          "type": "Discussion",
+          "days": [
+            "W"
+          ],
+          "start": "11:00",
+          "end": "11:50",
+          "section": "CS 2022-DD02",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": ""
+        }
+      ]
+    },
+    {
+      "code": "CS2102",
+      "title": "Object-Oriented Design Concepts",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        [
+          "CS1101",
+          "CS1102"
+        ]
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "B",
+        "D"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "12:00",
+          "end": "12:50",
+          "section": "CS 2102-BL01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2102 - Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "13:00",
+          "end": "13:50",
+          "section": "CS 2102-BL02",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2102 - Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "12:00",
+          "end": "12:50",
+          "section": "CS 2102-BX02",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2102 - Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "13:00",
+          "end": "13:50",
+          "section": "CS 2102-BX03",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2102 - Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "14:00",
+          "end": "14:50",
+          "section": "CS 2102-BX04",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2102 - Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "09:00",
+          "end": "09:50",
+          "section": "CS 2102-BX06",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2102 - Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "15:00",
+          "end": "15:50",
+          "section": "CS 2102-BX08",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2102 - Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "15:00",
+          "end": "15:50",
+          "section": "CS 2102-BX09",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2102 - Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "17:00",
+          "end": "17:50",
+          "section": "CS 2102-BX10",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2102 - Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 2102-BX11",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2102 - Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "16:00",
+          "end": "16:50",
+          "section": "CS 2102-BX12",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2102 - Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "11:00",
+          "end": "11:50",
+          "section": "CS 2102-BX13",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2102 - Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 2102-BX15",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2102 - Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "12:00",
+          "end": "12:50",
+          "section": "CS 2102-DL01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 2102 - Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "D",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "13:00",
+          "end": "13:50",
+          "section": "CS 2102-DX01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 2102 - Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "D",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "14:00",
+          "end": "14:50",
+          "section": "CS 2102-DX02",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 2102 - Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "D",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "15:00",
+          "end": "15:50",
+          "section": "CS 2102-DX03",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 2102 - Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "D",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "16:00",
+          "end": "16:50",
+          "section": "CS 2102-DX04",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 2102 - Object-Oriented Design Concepts ()"
+        }
+      ],
+      "lab_required": true
+    },
+    {
+      "code": "CS2103",
+      "title": "Accelerated Object-Oriented Design Concepts",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        [
+          "CS1101",
+          "CS1102"
+        ]
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "B"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "12:00",
+          "end": "12:50",
+          "section": "CS 2103-BL01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2103 - Accelerated Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "TH"
+          ],
+          "start": "09:00",
+          "end": "09:50",
+          "section": "CS 2103-BX01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2103 - Accelerated Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "TH"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 2103-BX02",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2103 - Accelerated Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "TH"
+          ],
+          "start": "11:00",
+          "end": "11:50",
+          "section": "CS 2103-BX03",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2103 - Accelerated Object-Oriented Design Concepts ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "TH"
+          ],
+          "start": "13:00",
+          "end": "13:50",
+          "section": "CS 2103-BX04",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2103 - Accelerated Object-Oriented Design Concepts ()"
+        }
+      ],
+      "lab_required": true
+    },
+    {
+      "code": "CS1004",
+      "title": "Introduction to Programing for Non-Majors",
+      "credit_units": 0.3333333333,
+      "recommended_background": [],
+      "background_note": "",
+      "typical_terms": [
+        "A",
+        "B",
+        "D"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "A",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "09:00",
+          "end": "09:50",
+          "section": "CS 1004-AL01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1004 - Introduction To Programming For Non-Majors (a)"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 1004-AX01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1004 - Introduction To Programming For Non-Majors (a)"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "11:00",
+          "end": "11:50",
+          "section": "CS 1004-AX02",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1004 - Introduction To Programming For Non-Majors (a)"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "12:00",
+          "end": "12:50",
+          "section": "CS 1004-AX03",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1004 - Introduction To Programming For Non-Majors (a)"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "09:00",
+          "end": "09:50",
+          "section": "CS 1004-AX04",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1004 - Introduction To Programming For Non-Majors (a)"
+        },
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "11:00",
+          "end": "11:50",
+          "section": "CS 1004-BL01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 1004 - Introduction To Programming For Non-Majors (a)"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "08:00",
+          "end": "08:50",
+          "section": "CS 1004-BX01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 1004 - Introduction To Programming For Non-Majors (a)"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "09:00",
+          "end": "09:50",
+          "section": "CS 1004-BX02",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 1004 - Introduction To Programming For Non-Majors (a)"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "12:00",
+          "end": "12:50",
+          "section": "CS 1004-BX03",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 1004 - Introduction To Programming For Non-Majors (a)"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 1004-BX04",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 1004 - Introduction To Programming For Non-Majors (a)"
+        },
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "12:00",
+          "end": "13:50",
+          "section": "CS 1004-DL01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 1004 - Introduction To Programming For Non-Majors ()"
+        },
+        {
+          "term": "D",
+          "type": "Lab",
+          "days": [
+            "TH"
+          ],
+          "start": "11:00",
+          "end": "11:50",
+          "section": "CS 1004-DX01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 1004 - Introduction To Programming For Non-Majors ()"
+        },
+        {
+          "term": "D",
+          "type": "Lab",
+          "days": [
+            "TH"
+          ],
+          "start": "09:00",
+          "end": "09:50",
+          "section": "CS 1004-DX02",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 1004 - Introduction To Programming For Non-Majors ()"
+        },
+        {
+          "term": "D",
+          "type": "Lab",
+          "days": [
+            "TH"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 1004-DX03",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 1004 - Introduction To Programming For Non-Majors ()"
+        },
+        {
+          "term": "D",
+          "type": "Lab",
+          "days": [
+            "TH"
+          ],
+          "start": "12:00",
+          "end": "12:50",
+          "section": "CS 1004-DX04",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 1004 - Introduction To Programming For Non-Majors ()"
+        }
+      ],
+      "lab_required": true
+    },
+    {
+      "code": "CS1005",
+      "title": "Programing for Engineers",
+      "credit_units": 0.33333333,
+      "recommended_background": [],
+      "background_note": "",
+      "typical_terms": [
+        "A",
+        "C"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "A",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 1005-AL01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1005 - Programming for Engineers ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "09:00",
+          "end": "10:50",
+          "section": "CS 1005-AX01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1005 - Programming for Engineers ()"
+        },
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "12:00",
+          "end": "12:50",
+          "section": "CS 1005-CL01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": "2027 Spring C Term: CS 1005 - Programming for Engineers (a)"
+        },
+        {
+          "term": "C",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "09:00",
+          "end": "10:50",
+          "section": "CS 1005-CX01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": "2027 Spring C Term: CS 1005 - Programming for Engineers (a)"
+        }
+      ],
+      "lab_required": true
+    },
+    {
+      "code": "CS1102",
+      "title": "Accelerated Introduction to Program Design",
+      "credit_units": 0.33333333,
+      "recommended_background": [],
+      "background_note": "Substantial prior programing experience such as AP Computer science",
+      "typical_terms": [
+        "A"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "A",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "09:00",
+          "end": "09:50",
+          "section": "CS 1102-AL01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1102 - Accelerated Introduction To Program Design ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "13:00",
+          "end": "13:50",
+          "section": "CS 1102-AX01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1102 - Accelerated Introduction To Program Design ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "14:00",
+          "end": "14:50",
+          "section": "CS 1102-AX02",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1102 - Accelerated Introduction To Program Design ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "15:00",
+          "end": "15:50",
+          "section": "CS 1102-AX03",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1102 - Accelerated Introduction To Program Design ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "12:00",
+          "end": "12:50",
+          "section": "CS 1102-AX04",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 1102 - Accelerated Introduction To Program Design ()"
+        }
+      ],
+      "lab_required": true
+    },
+    {
+      "code": "CS2119",
+      "title": "Application Building with Object-Oriented Concepts",
+      "credit_units": 0.3333333333,
+      "recommended_background": [
+        [
+          "CS1101",
+          "CS1102",
+          "CS1004",
+          "CS1005"
+        ]
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "D"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 2119-DL01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 2119 - Application Building With Object-Oriented Concepts ()"
+        },
+        {
+          "term": "D",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "11:00",
+          "end": "11:50",
+          "section": "CS 2119-DX01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 2119 - Application Building With Object-Oriented Concepts ()"
+        },
+        {
+          "term": "D",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "09:00",
+          "end": "09:50",
+          "section": "CS 2119-DX02",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 2119 - Application Building With Object-Oriented Concepts ()"
+        }
+      ],
+      "lab_required": true
+    },
+    {
+      "code": "CS2223",
+      "title": "Algorithms",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        [
+          "CS2102",
+          "CS2103"
+        ],
+        "CS2022"
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "A",
+        "B",
+        "D"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "A",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "09:00",
+          "end": "09:50",
+          "section": "CS 2223-A01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": ""
+        },
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 2223-B01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": ""
+        },
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 2223-D01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": ""
+        },
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "15:00",
+          "end": "15:50",
+          "section": "CS 2223-D02",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS2301",
+      "title": "System Programming for Non-Major",
+      "credit_units": 0.3333333333,
+      "recommended_background": [
+        [
+          "CS1101",
+          "CS1102",
+          "CS1004",
+          "CS1005"
+        ]
+      ],
+      "background_note": "significant programing experience",
+      "typical_terms": [
+        "B"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "15:00",
+          "end": "15:50",
+          "section": "CS 2301-BL01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2301 - Systems Programming For Non-Majors ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "14:00",
+          "end": "14:50",
+          "section": "CS 2301-BX01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2301 - Systems Programming For Non-Majors ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "15:00",
+          "end": "15:50",
+          "section": "CS 2301-BX02",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2301 - Systems Programming For Non-Majors ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "16:00",
+          "end": "16:50",
+          "section": "CS 2301-BX03",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 2301 - Systems Programming For Non-Majors ()"
+        }
+      ],
+      "lab_required": true
+    },
+    {
+      "code": "CS2303",
+      "title": "System Programing Concepts",
+      "credit_units": 0.3333333333,
+      "recommended_background": [
+        [
+          "CS2102",
+          "CS2103",
+          "CS2119"
+        ]
+      ],
+      "background_note": "Or substantial object-oriented programing experience",
+      "typical_terms": [
+        "A",
+        "C"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "A",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "12:00",
+          "end": "12:50",
+          "section": "CS 2303-AL01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 2303 - Systems Programming Concepts ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "09:00",
+          "end": "09:50",
+          "section": "CS 2303-AX01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 2303 - Systems Programming Concepts ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 2303-AX02",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 2303 - Systems Programming Concepts ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "12:00",
+          "end": "12:50",
+          "section": "CS 2303-AX03",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 2303 - Systems Programming Concepts ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "11:00",
+          "end": "11:50",
+          "section": "CS 2303-AX04",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 2303 - Systems Programming Concepts ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "14:00",
+          "end": "14:50",
+          "section": "CS 2303-AX05",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 2303 - Systems Programming Concepts ()"
+        },
+        {
+          "term": "A",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "13:00",
+          "end": "13:50",
+          "section": "CS 2303-AX06",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": "2026 Fall A Term: CS 2303 - Systems Programming Concepts ()"
+        },
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 2303-CL01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": "2027 Spring C Term: CS 2303 - Systems Programming Concepts ()"
+        },
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "14:00",
+          "end": "14:50",
+          "section": "CS 2303-CL02",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": "2027 Spring C Term: CS 2303 - Systems Programming Concepts ()"
+        },
+        {
+          "term": "C",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "11:00",
+          "end": "11:50",
+          "section": "CS 2303-CX01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": "2027 Spring C Term: CS 2303 - Systems Programming Concepts ()"
+        },
+        {
+          "term": "C",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "14:00",
+          "end": "14:50",
+          "section": "CS 2303-CX02",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": "2027 Spring C Term: CS 2303 - Systems Programming Concepts ()"
+        },
+        {
+          "term": "C",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "15:00",
+          "end": "15:50",
+          "section": "CS 2303-CX03",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": "2027 Spring C Term: CS 2303 - Systems Programming Concepts ()"
+        },
+        {
+          "term": "C",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "16:00",
+          "end": "16:50",
+          "section": "CS 2303-CX04",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": "2027 Spring C Term: CS 2303 - Systems Programming Concepts ()"
+        },
+        {
+          "term": "C",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "12:00",
+          "end": "12:50",
+          "section": "CS 2303-CX13",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": "2027 Spring C Term: CS 2303 - Systems Programming Concepts ()"
+        },
+        {
+          "term": "C",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "13:00",
+          "end": "13:50",
+          "section": "CS 2303-CX15",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": "2027 Spring C Term: CS 2303 - Systems Programming Concepts ()"
+        },
+        {
+          "term": "C",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "14:00",
+          "end": "14:50",
+          "section": "CS 2303-CX16",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": "2027 Spring C Term: CS 2303 - Systems Programming Concepts ()"
+        },
+        {
+          "term": "C",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "15:00",
+          "end": "15:50",
+          "section": "CS 2303-CX17",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": "2027 Spring C Term: CS 2303 - Systems Programming Concepts ()"
+        }
+      ],
+      "lab_required": true
+    },
+    {
+      "code": "CS3013",
+      "title": "Operating Systems",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        [
+          "CS2303",
+          "CS2301"
+        ],
+        "CS2011"
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "A",
+        "C"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "A",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "12:00",
+          "end": "13:50",
+          "section": "CS 3013-A01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": ""
+        },
+        {
+          "term": "A",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "12:00",
+          "end": "13:50",
+          "section": "CS 3013-A02",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": ""
+        },
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 3013-C01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS3041",
+      "title": "Human-Computer Interaction",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        [
+          "CS2102",
+          "CS2103",
+          "CS2119"
+        ]
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "B",
+        "D"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "12:00",
+          "end": "13:50",
+          "section": "CS 3041-B01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": ""
+        },
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "12:00",
+          "end": "13:50",
+          "section": "CS 3041-D01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS3043",
+      "title": "Social Implications of Information Processing",
+      "credit_units": 0.333333333,
+      "recommended_background": [],
+      "background_note": "General Knowledge of computers and computer systems",
+      "typical_terms": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "A",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "16:00",
+          "end": "17:50",
+          "section": "CS 3043-A02",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": ""
+        },
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 3043-B01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": ""
+        },
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 3043-B02",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": ""
+        },
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "16:00",
+          "end": "17:50",
+          "section": "CS 3043-C01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        },
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "12:00",
+          "end": "13:50",
+          "section": "CS 3043-C02",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        },
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 3043-C03",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        },
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 3043-D02",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": ""
+        },
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "10:00",
+          "end": "11:50",
+          "section": "CS 3043-D03",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS3133",
+      "title": "Foundations of Computer Science",
+      "credit_units": 0.3333333333,
+      "recommended_background": [
+        "CS2022",
+        "CS2223"
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "A",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "10:00",
+          "end": "11:50",
+          "section": "CS 3133-A01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": ""
+        },
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "09:00",
+          "end": "09:50",
+          "section": "CS 3133-B01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": ""
+        },
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "12:00",
+          "end": "12:50",
+          "section": "CS 3133-C01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS3404",
+      "title": "Introduction to Security",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        [
+          "CS1101",
+          "CS1102"
+        ]
+      ],
+      "background_note": "This course assumes basic understanding of program design and systems programming concepts ",
+      "typical_terms": [
+        "C"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 3404-C01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS3431",
+      "title": "Database Systems I",
+      "credit_units": 0.33333333333,
+      "recommended_background": [
+        "CS2022",
+        [
+          "CS2102",
+          "CS2103",
+          "CS2119"
+        ]
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "A",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "12:00",
+          "end": "13:50",
+          "section": "CS 3431-A01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": ""
+        },
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "12:00",
+          "end": "13:50",
+          "section": "CS 3431-B01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": ""
+        },
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "09:00",
+          "end": "10:50",
+          "section": "CS 3431-C01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        },
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 3431-D01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS3516",
+      "title": "Computer Networks",
+      "credit_units": 0.3333333333,
+      "recommended_background": [
+        [
+          "CS2301",
+          "CS2303"
+        ]
+      ],
+      "background_note": "Or significant knowledge of C/C++",
+      "typical_terms": [
+        "B",
+        "C",
+        "D"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 3516-B01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": ""
+        },
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "12:00",
+          "end": "13:50",
+          "section": "CS 3516-C01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        },
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "10:00",
+          "end": "11:50",
+          "section": "CS 3516-D01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS3733",
+      "title": "Software Engineering",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        [
+          "CS2102",
+          "CS2103",
+          "CS2119"
+        ]
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "B",
+        "C",
+        "D"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "13:00",
+          "end": "13:50",
+          "section": "CS 3733-BL01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 3733 - Software Engineering ()"
+        },
+        {
+          "term": "B",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "13:00",
+          "end": "13:50",
+          "section": "CS 3733-BX01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": "2026 Fall B Term: CS 3733 - Software Engineering ()"
+        },
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "14:00",
+          "end": "14:50",
+          "section": "CS 3733-CL01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": "2027 Spring C Term: CS 3733 - Software Engineering ()"
+        },
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "09:00",
+          "end": "09:50",
+          "section": "CS 3733-CL02",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        },
+        {
+          "term": "C",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 3733-CX01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": "2027 Spring C Term: CS 3733 - Software Engineering ()"
+        },
+        {
+          "term": "C",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "09:00",
+          "end": "10:50",
+          "section": "CS 3733-CX02",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        },
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "11:00",
+          "end": "11:50",
+          "section": "CS 3733-DL01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 3733 - Software Engineering ()"
+        },
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "15:00",
+          "end": "15:50",
+          "section": "CS 3733-DL02",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 3733 - Software Engineering ()"
+        },
+        {
+          "term": "D",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "11:00",
+          "end": "12:50",
+          "section": "CS 3733-DX01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 3733 - Software Engineering ()"
+        },
+        {
+          "term": "D",
+          "type": "Lab",
+          "days": [
+            "W"
+          ],
+          "start": "15:00",
+          "end": "16:50",
+          "section": "CS 3733-DX02",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": "2027 Spring D Term: CS 3733 - Software Engineering ()"
+        }
+      ],
+      "lab_required": true
+    },
+    {
+      "code": "CS4032",
+      "title": "Numerical Methods for Linear and Nonlinear Systems",
+      "credit_units": 0.33333333,
+      "recommended_background": [],
+      "background_note": "An ability to write computer programs in a scientific language is assumed",
+      "typical_terms": [
+        "C"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "W",
+            "TH",
+            "F"
+          ],
+          "start": "13:00",
+          "end": "13:50",
+          "section": "CS 4032-C02",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4033",
+      "title": "Numerical Methods for Calculus and Differential Equations",
+      "credit_units": 0.33333333333,
+      "recommended_background": [],
+      "background_note": "An ability to write computer programs in a scientific language is assumed.",
+      "typical_terms": [
+        "B"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable. Discussion meetings are stored separately and require scheduler support.",
+      "offerings": [
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "13:00",
+          "end": "13:50",
+          "section": "CS 4033-BL01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false,
+      "discussion_offerings": [
+        {
+          "term": "B",
+          "type": "Discussion",
+          "days": [
+            "W"
+          ],
+          "start": "13:00",
+          "end": "13:50",
+          "section": "CS 4033-BD01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": ""
+        }
+      ]
+    },
+    {
+      "code": "CS4099",
+      "title": "Special Topics in Computer Science",
+      "credit_units": 0.333333333,
+      "recommended_background": [],
+      "background_note": "",
+      "typical_terms": [
+        "C"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable. C 2027 offering is Special Topics: Quantum Computing; other topics may differ.",
+      "offerings": [
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "16:00",
+          "end": "17:50",
+          "section": "CS 4099-C01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4120",
+      "title": "Analysis of Algorithms",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        "CS2223"
+      ],
+      "background_note": "Some knowledge of probability",
+      "typical_terms": [
+        "A",
+        "B"
+      ],
+      "meeting_data_status": "unverified",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable. No timed lecture found for this course; legacy loader may use placeholder times."
+    },
+    {
+      "code": "CS4123",
+      "title": "Theory of Computation",
+      "credit_units": 0.33333333333333,
+      "recommended_background": [
+        "CS3133"
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "D"
+      ],
+      "meeting_data_status": "unverified",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable. No timed lecture found for this course; legacy loader may use placeholder times."
+    },
+    {
+      "code": "CS4233",
+      "title": "Object-Oriented Analysis and Design",
+      "credit_units": 0.3333333333333,
+      "recommended_background": [
+        "CS2303",
+        "CS3733"
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "B"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "10:00",
+          "end": "11:50",
+          "section": "CS 4233-B01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4241",
+      "title": "Webware: Computational Technology for Network Information Systems",
+      "credit_units": 0.33333333333,
+      "recommended_background": [
+        [
+          "CS2102",
+          "CS2103",
+          "CS2119"
+        ],
+        "CS3013"
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "A",
+        "C"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "A",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 4241-A01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": ""
+        },
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "12:00",
+          "end": "13:50",
+          "section": "CS 4241-C01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4300",
+      "title": "Graphics, Simulations and Aesthetics",
+      "credit_units": 0.33333333333,
+      "recommended_background": [
+        "CS4731",
+        "CS4241"
+      ],
+      "background_note": "Students should have experience with graphics, web, or game engine programming and multimedia development.",
+      "typical_terms": [
+        "A"
+      ],
+      "meeting_data_status": "unverified",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable. No timed lecture found for this course; legacy loader may use placeholder times."
+    },
+    {
+      "code": "CS4341",
+      "title": "Introduction to Artificial Intelligence",
+      "credit_units": 0.33333333333333,
+      "recommended_background": [
+        "CS2102",
+        "CS2223",
+        "CS3133"
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "A",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "08:00",
+          "end": "09:50",
+          "section": "CS 4341-A01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": ""
+        },
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "10:00",
+          "end": "11:50",
+          "section": "CS 4341-B01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": ""
+        },
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "09:00",
+          "end": "10:50",
+          "section": "CS 4341-C01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        },
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "12:00",
+          "end": "13:50",
+          "section": "CS 4341-D01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4342",
+      "title": "Machine Learning",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        "CS2223"
+      ],
+      "background_note": "Multivariate Calculus, Linear Algebra and Probability are encouraged background.",
+      "typical_terms": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "A",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "12:00",
+          "end": "13:50",
+          "section": "CS 4342-A01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": ""
+        },
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 4342-B01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": ""
+        },
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 4342-C01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        },
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "T",
+            "TH",
+            "F"
+          ],
+          "start": "10:00",
+          "end": "10:50",
+          "section": "CS 4342-D01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4343",
+      "title": "Deep Learning",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        "CS4342",
+        "CS2223"
+      ],
+      "background_note": "Knowledge of Linear Algebra",
+      "typical_terms": [
+        "A",
+        "B",
+        "C"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "A",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "10:00",
+          "end": "11:50",
+          "section": "CS 4343-A01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": ""
+        },
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 4343-B01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": ""
+        },
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 4343-C01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4344",
+      "title": "Natural Language Processing: From Foundations to Large Language Models",
+      "credit_units": 0.3333333333,
+      "recommended_background": [
+        "CS1101",
+        "CS2102",
+        "CS4342"
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "B"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 4344-B01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4345",
+      "title": "Multi-Agent Systems",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        "CS4445"
+      ],
+      "background_note": "Basic knowledge of linear algebra, probability theory, and Python programming. Familiarity with machine learning and deep learning",
+      "typical_terms": [
+        "D"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "10:00",
+          "end": "11:50",
+          "section": "CS 4345-D01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4401",
+      "title": "Software Security",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        "CS2011",
+        "CS2303",
+        "CS3013"
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "A",
+        "D"
+      ],
+      "meeting_data_status": "unverified",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable. No timed lecture found for this course; legacy loader may use placeholder times."
+    },
+    {
+      "code": "CS4402",
+      "title": "Reverse Engineering",
+      "credit_units": 0.3333333333,
+      "recommended_background": [
+        "CS2011",
+        "CS2303",
+        "CS3013"
+      ],
+      "background_note": "This course assumes a substantive understanding of machine organization and assembly language, systems programing concepts and operating systems",
+      "typical_terms": [
+        "D"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 4402-D01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4403",
+      "title": "Web Application Security",
+      "credit_units": 0.3333333333,
+      "recommended_background": [
+        "CS1101",
+        "CS2303",
+        "CS4241"
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "B"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "10:00",
+          "end": "11:50",
+          "section": "CS 4403-B01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4404",
+      "title": "Network Security",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        "CS3013",
+        "CS3516"
+      ],
+      "background_note": "The course requires enough programming and systems background to understand attacks and use systems tools. ",
+      "typical_terms": [
+        "B",
+        "C"
+      ],
+      "meeting_data_status": "unverified",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable. No timed lecture found for this course; legacy loader may use placeholder times."
+    },
+    {
+      "code": "CS4405",
+      "title": "Digital Forensics",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        "CS3013"
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "C"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 4405-C01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4432",
+      "title": "Database Systems II",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        "CS3431",
+        "CS3733"
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "A",
+        "B",
+        "D"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "A",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "08:00",
+          "end": "09:50",
+          "section": "CS 4432-A01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": ""
+        },
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "12:00",
+          "end": "13:50",
+          "section": "CS 4432-B01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": ""
+        },
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "12:00",
+          "end": "13:50",
+          "section": "CS 4432-D01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4433",
+      "title": "Big Data Management and Analytics",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        "CS4432"
+      ],
+      "background_note": "Knowledge in database systems and Programing experience are assumed",
+      "typical_terms": [
+        "C"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "12:00",
+          "end": "13:50",
+          "section": "CS 4433-C01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4445",
+      "title": "Data Mining and Knowledge Discovery in Databases",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        "CS2223",
+        "CS3431"
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "A",
+        "D"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "A",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "12:00",
+          "end": "13:50",
+          "section": "CS 4445-A01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-08-20",
+          "end_date": "2026-10-09",
+          "section_group": ""
+        },
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "12:00",
+          "end": "13:50",
+          "section": "CS 4445-D01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4513",
+      "title": "Distributed Computing Systems",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        "CS3013",
+        "CS3516"
+      ],
+      "background_note": "Systems programing experience",
+      "typical_terms": [
+        "C"
+      ],
+      "meeting_data_status": "unverified",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable. No timed lecture found for this course; legacy loader may use placeholder times."
+    },
+    {
+      "code": "CS4515",
+      "title": "Computer Architecture",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        "CS2011",
+        "CS3013"
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "D"
+      ],
+      "meeting_data_status": "unverified",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable. No timed lecture found for this course; legacy loader may use placeholder times."
+    },
+    {
+      "code": "CS4516",
+      "title": "Advanced Computer Networks",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        "CS3013",
+        "CS3516"
+      ],
+      "background_note": "knowledge of probability. The course assumes a familiarity with operating systems including Unix or Linux and significant experience with C/C++.",
+      "typical_terms": [
+        "D"
+      ],
+      "meeting_data_status": "unverified",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable. No timed lecture found for this course; legacy loader may use placeholder times."
+    },
+    {
+      "code": "CS4518",
+      "title": "Mobile and Ubiquitous Computing",
+      "credit_units": 0.333333333,
+      "recommended_background": [],
+      "background_note": "Proficiency in programming in Java, including classes, inheritance, exceptions, interfaces, and polymorphism",
+      "typical_terms": [
+        "C"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "12:00",
+          "end": "13:50",
+          "section": "CS 4518-C01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4533",
+      "title": "Techniques of Programing Language Translation",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        "CS2102",
+        "CS3133"
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "C"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "12:00",
+          "end": "13:50",
+          "section": "CS 4533-C01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4536",
+      "title": "Programing Languages",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        "CS2303",
+        "CS3133"
+      ],
+      "background_note": "experience programming in a functional language",
+      "typical_terms": [
+        "C"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 4536-C01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4731",
+      "title": "Computer Graphics",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        "CS2223",
+        "CS2303"
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "C"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "C",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 4731-C01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-01-13",
+          "end_date": "2027-03-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4732",
+      "title": "Computer Animation",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        "CS4731"
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "D"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "10:00",
+          "end": "11:50",
+          "section": "CS 4732-D01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4801",
+      "title": "Introduction to Cryptography and Communication Security",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        "CS2301"
+      ],
+      "background_note": "Discrete math is suggested",
+      "typical_terms": [
+        "D"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "D",
+          "type": "Lecture",
+          "days": [
+            "M",
+            "TH"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 4801-D01",
+          "academic_year": "2026-2027",
+          "start_date": "2027-03-15",
+          "end_date": "2027-05-05",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4804",
+      "title": "Data Visualization",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        "CS2102",
+        "CS2223"
+      ],
+      "background_note": "",
+      "typical_terms": [
+        "B"
+      ],
+      "meeting_data_status": "verified_offerings",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable.",
+      "offerings": [
+        {
+          "term": "B",
+          "type": "Lecture",
+          "days": [
+            "T",
+            "F"
+          ],
+          "start": "14:00",
+          "end": "15:50",
+          "section": "CS 4804-B01",
+          "academic_year": "2026-2027",
+          "start_date": "2026-10-19",
+          "end_date": "2026-12-11",
+          "section_group": ""
+        }
+      ],
+      "lab_required": false
+    },
+    {
+      "code": "CS4100",
+      "title": "Artificial Intelligence for Interactive Media and Games",
+      "credit_units": 0.333333333,
+      "recommended_background": [
+        "CS2102",
+        "CS2223"
+      ],
+      "background_note": "Knowledge of technical game development",
+      "typical_terms": [
+        "B",
+        "D"
+      ],
+      "meeting_data_status": "unverified",
+      "meeting_data_note": "Verified published A/B 2026 and C/D 2027 offerings. Missing entries do not establish that a course is unavailable. No timed lecture found for this course; legacy loader may use placeholder times."
+    }
+  ],
+  "schedule_metadata": {
+    "academic_year": "2026-2027",
+    "source_url": "https://courselistings.wpi.edu/assets/prod-data-raw.json",
+    "source_page": "https://courselistings.wpi.edu/",
+    "retrieved_on": "2026-12-07",
+    "verified_periods": [
+      "2026 Fall A Term",
+      "2026 Fall B Term",
+      "2027 Spring C Term",
+      "2027 Spring D Term"
+    ],
+    "coverage": "All four 2026-2027 terms checked. Course-specific missing data remains flagged.",
+    "integration_notes": [
+      "Offerings are used for the terms they cover; a typical term with no offering gets a placeholder with unknown times.",
+      "Labs and discussions are paired with a lecture from the same section_group when one exists.",
+      "discussion_offerings are scheduled: a course needs one discussion in any term that lists them.",
+      "recommended_background: every item is required; an inner list means any one of those courses.",
+      "Section dates apply to 2026-2027 only; do not assume recurrence in future years.",
+      "CS4033 duplicate entries consolidated; original typical term values retained as A/B, not verified."
+    ]
+  }
+}
